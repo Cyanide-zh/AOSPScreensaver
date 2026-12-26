@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">AOSP 屏保</string>
+    <string name="dream_name">AOSP 时钟屏幕保护程序</string>
+    <string name="settings_title">AOSP 锁屏时钟设置</string>
+    <string name="btn_preview">预览屏幕保护</string>
+    <string name="btn_set_system_screensaver">去系统设置设为屏幕保护程序</string>
+</resources>

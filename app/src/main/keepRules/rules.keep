@@ -1,0 +1,8 @@
+# Keep all classes in our app package (Activities, Services, Data models, Enums, UI)
+-keep class io.github.cyanide.aospscreensaver.** { *; }
+
+# Keep Enum values() and valueOf() methods
+-keepclassmembers enum * {
+    public static **[] values();
+    public static ** valueOf(java.lang.String);
+}
