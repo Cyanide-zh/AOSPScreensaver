@@ -16,6 +16,7 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
+          cache: gradle # 开启 Gradle 缓存，加快后续编译速度
 
       - name: Grant execute permission for gradlew
         run: chmod +x gradlew
