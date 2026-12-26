@@ -19,6 +19,15 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+	signingConfigs {  //github actions 使用
+		release {
+			storeFile file("keystore.jks")
+			storePassword System.getenv("KEYSTORE_PASSWORD")
+			keyAlias System.getenv("KEY_ALIAS")
+			keyPassword System.getenv("KEY_PASSWORD")
+		}
+	}  //github actions 使用
+    
     buildTypes {
         release {
             isMinifyEnabled = true
