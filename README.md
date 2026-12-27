@@ -37,6 +37,7 @@
   * 底部电池信息 Max X / Max Y 移动距离（dp）
   * 平移动画移动时间间隔（秒）
 
+![images](https://github.com/Cyanide-zh/AOSPScreensaver/blob/main/Screenshot_20261227-112841.png)
 ---
 
 ## 🛠️ 项目架构
@@ -84,6 +85,10 @@ app/src/main/java/io/github/cyanide/aospscreensaver/
    ```bash
    ./gradlew assembleRelease
    ```
+
+4. **也可使用Github Actions编译**：
+
+    编译完成后需手动为APK文件签名。
 
 ---
 
