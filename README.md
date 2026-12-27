@@ -102,5 +102,9 @@ app/src/main/java/io/github/cyanide/aospscreensaver/
 
 ## Credits
 Android Open Source Project https://source.android.com/
+
 Best Clock https://github.com/BlackyHawky/Clock
+
 Google Deskclock https://play.google.com/store/apps/details?id=com.google.android.deskclock
+
+
